@@ -8,7 +8,7 @@ class Kucing extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MenuScaffold(
-      content: Center(child: Image.asset("gambar/Dendro.PNG")),
+      content: Center(child: Image.asset("gambar/kucing.jpg")),
     );
   }
 }
